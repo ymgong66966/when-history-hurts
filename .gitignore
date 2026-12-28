@@ -1,0 +1,81 @@
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+# Scoped to the repository root: `src/whh/data/kuaisearch/build/` is tracked source.
+/build/
+/develop-eggs/
+/dist/
+/downloads/
+/eggs/
+/.eggs/
+/lib64/
+/parts/
+/sdist/
+/var/
+/wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+/MANIFEST
+/pip-wheel-metadata/
+
+# --- Environments ------------------------------------------------------------
+.env
+.venv
+/env/
+/venv/
+/ENV/
+.python-version
+
+# --- Testing / tooling -------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+.ipynb_checkpoints/
+
+# --- Benchmark releases and run artifacts ------------------------------------
+# Default roots for WHH_DATA_DIR / WHH_OUTPUT_DIR (see src/whh/config.py); the
+# benchmark releases themselves are never redistributed from this repository.
+/data/
+/outputs/
+/work/
+
+# --- Model checkpoints, caches, and tensors ----------------------------------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.cbm
+*.bin
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.parquet
+*.arrow
+*.feather
+*.jsonl.gz
+*.tar.gz
+*.zip
+
+# --- Generated figures (regenerate with scripts/figures/*.py) ----------------
+/figures/*.pdf
+/figures/*.png
+/figures/*.jpg
+/figures/preview/
+
+# --- Editors / OS ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
